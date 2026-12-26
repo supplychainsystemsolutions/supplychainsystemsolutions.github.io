@@ -66,3 +66,9 @@ footer .in{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}footer a{disp
 .aside p{color:var(--soft)}@media(min-width:861px){.aside{position:sticky;top:32px;align-self:start}}
 .faq details{border:1px solid var(--line);border-radius:6px;background:#fff;margin-bottom:12px}.faq details[open]{border-color:var(--ink)}
 .faq summary{padding:18px 60px 18px 24px;font-size:18px}.faq summary::after{right:22px;top:12px;color:#b3360a}.faq details p{padding:0 24px 8px;color:var(--soft)}
+/* articles */
+.art{padding-inline:max(20px,calc((100vw - 760px)/2))}.art h1{font-size:clamp(32px,4vw,48px)}
+article.art h2{font-size:clamp(24px,2.6vw,31px);margin:52px 0 16px}article.art{font-size:18px;line-height:1.65}article.art>:first-child{margin-top:0}
+article.art ul.tick,article.art>ol{margin:0 0 20px}article.art ul.tick li::before{top:8px}article.art>ol{padding-left:26px;display:grid;gap:10px}article.art>ol li::marker{font-weight:800}
+.ex{background:var(--ice);border-radius:8px;padding:22px 24px;margin:8px 0 24px}.ex p:last-child{margin:0}
+.tab{overflow-x:auto;margin:8px 0 24px}.tab table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.45}.tab th,.tab td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--line)}.tab th{border-bottom:2px solid var(--ink)}
