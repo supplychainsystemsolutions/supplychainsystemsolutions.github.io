@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://supplychainsystemsolutions.github.io/sitemap.xml
